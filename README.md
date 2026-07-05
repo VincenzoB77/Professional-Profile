@@ -29,7 +29,7 @@ His areas of expertise include psychodynamic and Jungian approaches to anxiety, 
 ---
 
 ## **Employment**
-### **Independent Practice — Clifton Park, New York (2021–present)**  
+### **Independent Practice — Clifton Park, New York (2022–present)**  
 **Jungian‑Oriented Psychoanalyst**  
 Provides depth‑psychological and phenomenological treatment for adults, integrating symbolic analysis, medical training, and advanced analytic practice.
 
